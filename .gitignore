@@ -1,0 +1,4 @@
+.venv/
+__pycache__/
+# arXiv does not let others republish this paper; the README links to it
+resources/cuad-paper.pdf

@@ -1,0 +1,796 @@
+{
+ "old rules": {
+  "Governing Law": {
+   "precision": 0.9696969696969697,
+   "precision range": [
+    0.9432989690721649,
+    0.9901477832512315
+   ],
+   "recall": 0.9014084507042254,
+   "recall range": [
+    0.8584474885844748,
+    0.937799043062201
+   ],
+   "exist": 213,
+   "false alarms": 1,
+   "nothing to find": 42
+  },
+  "Agreement Date": {
+   "precision": 0.8432432432432433,
+   "precision range": [
+    0.7877094972067039,
+    0.8938547486033519
+   ],
+   "recall": 0.78,
+   "recall range": [
+    0.7241379310344828,
+    0.8366336633663366
+   ],
+   "exist": 200,
+   "false alarms": 16,
+   "nothing to find": 55
+  },
+  "Expiration Date": {
+   "precision": 0.7687074829931972,
+   "precision range": [
+    0.6934306569343066,
+    0.8307692307692308
+   ],
+   "recall": 0.565,
+   "recall range": [
+    0.49261083743842365,
+    0.6328502415458938
+   ],
+   "exist": 200,
+   "false alarms": 6,
+   "nothing to find": 55
+  },
+  "Anti-Assignment": {
+   "precision": 0.90625,
+   "precision range": [
+    0.8601398601398601,
+    0.949685534591195
+   ],
+   "recall": 0.8100558659217877,
+   "recall range": [
+    0.7526881720430108,
+    0.8670212765957447
+   ],
+   "exist": 179,
+   "false alarms": 1,
+   "nothing to find": 76
+  }
+ },
+ "new rules": {
+  "Governing Law": {
+   "precision": 0.966183574879227,
+   "precision range": [
+    0.9393939393939394,
+    0.9902912621359223
+   ],
+   "recall": 0.9389671361502347,
+   "recall range": [
+    0.9033816425120773,
+    0.9707317073170731
+   ],
+   "exist": 213,
+   "false alarms": 1,
+   "nothing to find": 42
+  },
+  "Agreement Date": {
+   "precision": 0.8461538461538461,
+   "precision range": [
+    0.7947368421052632,
+    0.8952879581151832
+   ],
+   "recall": 0.825,
+   "recall range": [
+    0.7711442786069652,
+    0.8768472906403941
+   ],
+   "exist": 200,
+   "false alarms": 17,
+   "nothing to find": 55
+  },
+  "Expiration Date": {
+   "precision": 0.7710843373493976,
+   "precision range": [
+    0.7055214723926381,
+    0.8322981366459627
+   ],
+   "recall": 0.64,
+   "recall range": [
+    0.5714285714285714,
+    0.705
+   ],
+   "exist": 200,
+   "false alarms": 8,
+   "nothing to find": 55
+  },
+  "Anti-Assignment": {
+   "precision": 0.8728323699421965,
+   "precision range": [
+    0.8214285714285714,
+    0.9209039548022598
+   ],
+   "recall": 0.8435754189944135,
+   "recall range": [
+    0.7885714285714286,
+    0.8959537572254336
+   ],
+   "exist": 179,
+   "false alarms": 4,
+   "nothing to find": 76
+  }
+ },
+ "sure": {
+  "Governing Law": {
+   "strong": [
+    187,
+    193
+   ],
+   "weak": [
+    13,
+    14
+   ]
+  },
+  "Agreement Date": {
+   "strong": [
+    163,
+    193
+   ],
+   "weak": [
+    2,
+    2
+   ]
+  },
+  "Expiration Date": {
+   "strong": [
+    63,
+    75
+   ],
+   "weak": [
+    65,
+    91
+   ]
+  },
+  "Anti-Assignment": {
+   "strong": [
+    60,
+    69
+   ],
+   "weak": [
+    91,
+    104
+   ]
+  }
+ },
+ "first 30": {
+  "Rules only": {
+   "Governing Law": {
+    "precision": 0.875,
+    "precision range": [
+     0.7272727272727273,
+     1.0
+    ],
+    "recall": 0.875,
+    "recall range": [
+     0.72,
+     1.0
+    ],
+    "exist": 24,
+    "false alarms": 1,
+    "nothing to find": 6
+   },
+   "Agreement Date": {
+    "precision": 0.9130434782608695,
+    "precision range": [
+     0.7777777777777778,
+     1.0
+    ],
+    "recall": 0.8076923076923077,
+    "recall range": [
+     0.64,
+     0.9583333333333334
+    ],
+    "exist": 26,
+    "false alarms": 0,
+    "nothing to find": 4
+   },
+   "Expiration Date": {
+    "precision": 0.7058823529411765,
+    "precision range": [
+     0.4666666666666667,
+     0.9166666666666666
+    ],
+    "recall": 0.48,
+    "recall range": [
+     0.2857142857142857,
+     0.6666666666666666
+    ],
+    "exist": 25,
+    "false alarms": 0,
+    "nothing to find": 5
+   },
+   "Anti-Assignment": {
+    "precision": 0.7777777777777778,
+    "precision range": [
+     0.5714285714285714,
+     0.9444444444444444
+    ],
+    "recall": 0.7777777777777778,
+    "recall range": [
+     0.5714285714285714,
+     0.9444444444444444
+    ],
+    "exist": 18,
+    "false alarms": 0,
+    "nothing to find": 12
+   },
+   "All four": {
+    "precision": 0.8292682926829268,
+    "precision range": [
+     0.7466666666666667,
+     0.8987341772151899
+    ],
+    "recall": 0.7311827956989247,
+    "recall range": [
+     0.6237623762376238,
+     0.8191489361702128
+    ],
+    "exist": 93,
+    "false alarms": 1,
+    "nothing to find": 27
+   },
+   "contracts sent to AI": 0
+  },
+  "AI only": {
+   "Governing Law": {
+    "precision": 0.92,
+    "precision range": [
+     0.7916666666666666,
+     1.0
+    ],
+    "recall": 0.9583333333333334,
+    "recall range": [
+     0.8571428571428571,
+     1.0
+    ],
+    "exist": 24,
+    "false alarms": 1,
+    "nothing to find": 6
+   },
+   "Agreement Date": {
+    "precision": 0.9615384615384616,
+    "precision range": [
+     0.875,
+     1.0
+    ],
+    "recall": 0.9615384615384616,
+    "recall range": [
+     0.875,
+     1.0
+    ],
+    "exist": 26,
+    "false alarms": 0,
+    "nothing to find": 4
+   },
+   "Expiration Date": {
+    "precision": 1.0,
+    "precision range": [
+     1.0,
+     1.0
+    ],
+    "recall": 0.96,
+    "recall range": [
+     0.8695652173913043,
+     1.0
+    ],
+    "exist": 25,
+    "false alarms": 0,
+    "nothing to find": 5
+   },
+   "Anti-Assignment": {
+    "precision": 1.0,
+    "precision range": [
+     1.0,
+     1.0
+    ],
+    "recall": 1.0,
+    "recall range": [
+     1.0,
+     1.0
+    ],
+    "exist": 18,
+    "false alarms": 0,
+    "nothing to find": 12
+   },
+   "All four": {
+    "precision": 0.967741935483871,
+    "precision range": [
+     0.9239130434782609,
+     1.0
+    ],
+    "recall": 0.967741935483871,
+    "recall range": [
+     0.9239130434782609,
+     1.0
+    ],
+    "exist": 93,
+    "false alarms": 1,
+    "nothing to find": 27
+   },
+   "contracts sent to AI": 30
+  },
+  "AI where the rule is blank": {
+   "Governing Law": {
+    "precision": 0.84,
+    "precision range": [
+     0.68,
+     0.9629629629629629
+    ],
+    "recall": 0.875,
+    "recall range": [
+     0.72,
+     1.0
+    ],
+    "exist": 24,
+    "false alarms": 1,
+    "nothing to find": 6
+   },
+   "Agreement Date": {
+    "precision": 0.9230769230769231,
+    "precision range": [
+     0.8076923076923077,
+     1.0
+    ],
+    "recall": 0.9230769230769231,
+    "recall range": [
+     0.8076923076923077,
+     1.0
+    ],
+    "exist": 26,
+    "false alarms": 0,
+    "nothing to find": 4
+   },
+   "Expiration Date": {
+    "precision": 0.7916666666666666,
+    "precision range": [
+     0.6153846153846154,
+     0.9523809523809523
+    ],
+    "recall": 0.76,
+    "recall range": [
+     0.5769230769230769,
+     0.9166666666666666
+    ],
+    "exist": 25,
+    "false alarms": 0,
+    "nothing to find": 5
+   },
+   "Anti-Assignment": {
+    "precision": 0.7777777777777778,
+    "precision range": [
+     0.5714285714285714,
+     0.9444444444444444
+    ],
+    "recall": 0.7777777777777778,
+    "recall range": [
+     0.5714285714285714,
+     0.9444444444444444
+    ],
+    "exist": 18,
+    "false alarms": 0,
+    "nothing to find": 12
+   },
+   "All four": {
+    "precision": 0.8387096774193549,
+    "precision range": [
+     0.7619047619047619,
+     0.9032258064516129
+    ],
+    "recall": 0.8387096774193549,
+    "recall range": [
+     0.7578947368421053,
+     0.9069767441860465
+    ],
+    "exist": 93,
+    "false alarms": 1,
+    "nothing to find": 27
+   },
+   "contracts sent to AI": 20
+  },
+  "Rule for law and transfer, AI for rest": {
+   "Governing Law": {
+    "precision": 0.84,
+    "precision range": [
+     0.68,
+     0.9629629629629629
+    ],
+    "recall": 0.875,
+    "recall range": [
+     0.72,
+     1.0
+    ],
+    "exist": 24,
+    "false alarms": 1,
+    "nothing to find": 6
+   },
+   "Agreement Date": {
+    "precision": 0.9615384615384616,
+    "precision range": [
+     0.875,
+     1.0
+    ],
+    "recall": 0.9615384615384616,
+    "recall range": [
+     0.875,
+     1.0
+    ],
+    "exist": 26,
+    "false alarms": 0,
+    "nothing to find": 4
+   },
+   "Expiration Date": {
+    "precision": 1.0,
+    "precision range": [
+     1.0,
+     1.0
+    ],
+    "recall": 0.96,
+    "recall range": [
+     0.8695652173913043,
+     1.0
+    ],
+    "exist": 25,
+    "false alarms": 0,
+    "nothing to find": 5
+   },
+   "Anti-Assignment": {
+    "precision": 0.7777777777777778,
+    "precision range": [
+     0.5714285714285714,
+     0.9444444444444444
+    ],
+    "recall": 0.7777777777777778,
+    "recall range": [
+     0.5714285714285714,
+     0.9444444444444444
+    ],
+    "exist": 18,
+    "false alarms": 0,
+    "nothing to find": 12
+   },
+   "All four": {
+    "precision": 0.9032258064516129,
+    "precision range": [
+     0.8383838383838383,
+     0.9578947368421052
+    ],
+    "recall": 0.9032258064516129,
+    "recall range": [
+     0.8414634146341463,
+     0.956989247311828
+    ],
+    "exist": 93,
+    "false alarms": 1,
+    "nothing to find": 27
+   },
+   "contracts sent to AI": 30
+  }
+ },
+ "ai test": {
+  "Rules only": {
+   "Governing Law": {
+    "precision": 0.9781420765027322,
+    "precision range": [
+     0.9553072625698324,
+     0.9946808510638298
+    ],
+    "recall": 0.9470899470899471,
+    "recall range": [
+     0.9120879120879121,
+     0.9776536312849162
+    ],
+    "exist": 189,
+    "false alarms": 0,
+    "nothing to find": 36
+   },
+   "Agreement Date": {
+    "precision": 0.8372093023255814,
+    "precision range": [
+     0.7802197802197802,
+     0.8881987577639752
+    ],
+    "recall": 0.8275862068965517,
+    "recall range": [
+     0.7687861271676301,
+     0.8802395209580839
+    ],
+    "exist": 174,
+    "false alarms": 17,
+    "nothing to find": 51
+   },
+   "Expiration Date": {
+    "precision": 0.7785234899328859,
+    "precision range": [
+     0.7066666666666667,
+     0.8424657534246576
+    ],
+    "recall": 0.6628571428571428,
+    "recall range": [
+     0.5898876404494382,
+     0.7303370786516854
+    ],
+    "exist": 175,
+    "false alarms": 8,
+    "nothing to find": 50
+   },
+   "Anti-Assignment": {
+    "precision": 0.8838709677419355,
+    "precision range": [
+     0.832258064516129,
+     0.934640522875817
+    ],
+    "recall": 0.8509316770186336,
+    "recall range": [
+     0.7948717948717948,
+     0.9056603773584906
+    ],
+    "exist": 161,
+    "false alarms": 4,
+    "nothing to find": 64
+   },
+   "All four": {
+    "precision": 0.874051593323217,
+    "precision range": [
+     0.8475073313782991,
+     0.9017341040462428
+    ],
+    "recall": 0.8240343347639485,
+    "recall range": [
+     0.7961309523809523,
+     0.8510028653295129
+    ],
+    "exist": 699,
+    "false alarms": 29,
+    "nothing to find": 201
+   },
+   "contracts sent to AI": 0
+  },
+  "AI only": {
+   "Governing Law": {
+    "precision": 0.9576719576719577,
+    "precision range": [
+     0.9259259259259259,
+     0.9838709677419355
+    ],
+    "recall": 0.9576719576719577,
+    "recall range": [
+     0.9259259259259259,
+     0.9838709677419355
+    ],
+    "exist": 189,
+    "false alarms": 0,
+    "nothing to find": 36
+   },
+   "Agreement Date": {
+    "precision": 0.8757062146892656,
+    "precision range": [
+     0.8255813953488372,
+     0.9217877094972067
+    ],
+    "recall": 0.8806818181818182,
+    "recall range": [
+     0.8305084745762712,
+     0.9273743016759777
+    ],
+    "exist": 176,
+    "false alarms": 6,
+    "nothing to find": 49
+   },
+   "Expiration Date": {
+    "precision": 0.8764044943820225,
+    "precision range": [
+     0.825136612021858,
+     0.9222222222222223
+    ],
+    "recall": 0.8914285714285715,
+    "recall range": [
+     0.8421052631578947,
+     0.9333333333333333
+    ],
+    "exist": 175,
+    "false alarms": 13,
+    "nothing to find": 50
+   },
+   "Anti-Assignment": {
+    "precision": 0.9202453987730062,
+    "precision range": [
+     0.8757396449704142,
+     0.9612903225806452
+    ],
+    "recall": 0.9316770186335404,
+    "recall range": [
+     0.8910256410256411,
+     0.9671052631578947
+    ],
+    "exist": 161,
+    "false alarms": 5,
+    "nothing to find": 64
+   },
+   "All four": {
+    "precision": 0.9080622347949081,
+    "precision range": [
+     0.8774104683195593,
+     0.9345403899721448
+    ],
+    "recall": 0.9158345221112696,
+    "recall range": [
+     0.8851744186046512,
+     0.9425770308123249
+    ],
+    "exist": 701,
+    "false alarms": 24,
+    "nothing to find": 199
+   },
+   "contracts sent to AI": 225
+  },
+  "AI where the rule is blank": {
+   "Governing Law": {
+    "precision": 0.9788359788359788,
+    "precision range": [
+     0.9567567567567568,
+     0.9948453608247423
+    ],
+    "recall": 0.9788359788359788,
+    "recall range": [
+     0.9567567567567568,
+     0.9948453608247423
+    ],
+    "exist": 189,
+    "false alarms": 0,
+    "nothing to find": 36
+   },
+   "Agreement Date": {
+    "precision": 0.8253968253968254,
+    "precision range": [
+     0.7692307692307693,
+     0.8769230769230769
+    ],
+    "recall": 0.8914285714285715,
+    "recall range": [
+     0.8426966292134831,
+     0.9352941176470588
+    ],
+    "exist": 175,
+    "false alarms": 18,
+    "nothing to find": 50
+   },
+   "Expiration Date": {
+    "precision": 0.7540983606557377,
+    "precision range": [
+     0.6898395721925134,
+     0.8160919540229885
+    ],
+    "recall": 0.7885714285714286,
+    "recall range": [
+     0.7262569832402235,
+     0.847953216374269
+    ],
+    "exist": 175,
+    "false alarms": 15,
+    "nothing to find": 50
+   },
+   "Anti-Assignment": {
+    "precision": 0.8614457831325302,
+    "precision range": [
+     0.80625,
+     0.9119496855345912
+    ],
+    "recall": 0.8881987577639752,
+    "recall range": [
+     0.8376623376623377,
+     0.935064935064935
+    ],
+    "exist": 161,
+    "false alarms": 7,
+    "nothing to find": 64
+   },
+   "All four": {
+    "precision": 0.8555708390646493,
+    "precision range": [
+     0.8294993234100135,
+     0.8824324324324324
+    ],
+    "recall": 0.8885714285714286,
+    "recall range": [
+     0.8653576437587658,
+     0.9108910891089109
+    ],
+    "exist": 700,
+    "false alarms": 40,
+    "nothing to find": 200
+   },
+   "contracts sent to AI": 137
+  },
+  "Rule for law and transfer, AI for rest": {
+   "Governing Law": {
+    "precision": 0.9788359788359788,
+    "precision range": [
+     0.9567567567567568,
+     0.9948453608247423
+    ],
+    "recall": 0.9788359788359788,
+    "recall range": [
+     0.9567567567567568,
+     0.9948453608247423
+    ],
+    "exist": 189,
+    "false alarms": 0,
+    "nothing to find": 36
+   },
+   "Agreement Date": {
+    "precision": 0.8757062146892656,
+    "precision range": [
+     0.8255813953488372,
+     0.9217877094972067
+    ],
+    "recall": 0.8806818181818182,
+    "recall range": [
+     0.8305084745762712,
+     0.9273743016759777
+    ],
+    "exist": 176,
+    "false alarms": 6,
+    "nothing to find": 49
+   },
+   "Expiration Date": {
+    "precision": 0.8764044943820225,
+    "precision range": [
+     0.825136612021858,
+     0.9222222222222223
+    ],
+    "recall": 0.8914285714285715,
+    "recall range": [
+     0.8421052631578947,
+     0.9333333333333333
+    ],
+    "exist": 175,
+    "false alarms": 13,
+    "nothing to find": 50
+   },
+   "Anti-Assignment": {
+    "precision": 0.8614457831325302,
+    "precision range": [
+     0.80625,
+     0.9119496855345912
+    ],
+    "recall": 0.8881987577639752,
+    "recall range": [
+     0.8376623376623377,
+     0.935064935064935
+    ],
+    "exist": 161,
+    "false alarms": 7,
+    "nothing to find": 64
+   },
+   "All four": {
+    "precision": 0.9,
+    "precision range": [
+     0.8774002954209749,
+     0.9235048678720446
+    ],
+    "recall": 0.9115549215406562,
+    "recall range": [
+     0.8896648044692738,
+     0.9331476323119777
+    ],
+    "exist": 701,
+    "false alarms": 26,
+    "nothing to find": 199
+   },
+   "contracts sent to AI": 225
+  }
+ }
+}
